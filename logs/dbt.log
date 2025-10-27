@@ -1,0 +1,587 @@
+[0m14:03:30.437259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c4c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109aa7890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109aa7b10>]}
+
+
+============================== 14:03:30.440112 | 0e9993c0-be84-4cb8-962e-12686d2981c3 ==============================
+[0m14:03:30.440112 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:03:30.440414 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'quiet': 'False', 'target_path': 'None', 'use_experimental_parser': 'False', 'log_path': 'logs', 'empty': 'None', 'introspect': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'profiles_dir': '/Users/rushabh/.dbt', 'fail_fast': 'False', 'debug': 'False', 'invocation_command': 'dbt init netflix', 'write_json': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'partial_parse': 'True'}
+[0m14:03:30.451945 [debug] [MainThread]: Starter project path: /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m14:03:30.456368 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:03:30.456570 [info ] [MainThread]: Setting up your profile.
+[0m14:06:17.866288 [info ] [MainThread]: Profile netflix written to /Users/rushabh/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m14:06:17.920950 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 167.52211, "process_in_blocks": "0", "process_kernel_time": 0.216274, "process_mem_max_rss": "126451712", "process_out_blocks": "0", "process_user_time": 0.892542}
+[0m14:06:17.924825 [debug] [MainThread]: Command `dbt init` succeeded at 14:06:17.924527 after 167.53 seconds
+[0m14:06:17.926064 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a7622c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a7b4a70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a626250>]}
+[0m14:06:17.926791 [debug] [MainThread]: Flushing usage events
+[0m14:06:18.519636 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:15:29.892054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aca42f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb07890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb07b10>]}
+
+
+============================== 14:15:29.895272 | b8ea09cc-ff03-4b53-a4e9-c6306557564c ==============================
+[0m14:15:29.895272 [info ] [MainThread]: Running with dbt=1.10.13
+[0m14:15:29.895617 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'cache_selected_only': 'False', 'printer_width': '80', 'log_path': 'logs', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'quiet': 'False', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/rushabh/.dbt', 'write_json': 'True', 'introspect': 'True', 'empty': 'False', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'partial_parse': 'True', 'version_check': 'True', 'log_format': 'default', 'debug': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'static_parser': 'True', 'use_colors': 'True'}
+[0m14:15:29.895944 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:15:29.897991 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.04447154, "process_in_blocks": "0", "process_kernel_time": 0.120141, "process_mem_max_rss": "109428736", "process_out_blocks": "0", "process_user_time": 0.584157}
+[0m14:15:29.898272 [debug] [MainThread]: Command `dbt run` failed at 14:15:29.898217 after 0.04 seconds
+[0m14:15:29.898443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb7c180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b9fa9f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b986470>]}
+[0m14:15:29.898606 [debug] [MainThread]: Flushing usage events
+[0m14:15:30.474960 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:53:44.979566 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1082ec2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10914fb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10914f890>]}
+
+
+============================== 11:53:44.982989 | 5fab5583-390f-45f0-8251-203bb1ffc9c9 ==============================
+[0m11:53:44.982989 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:53:44.983299 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'partial_parse': 'True', 'use_colors': 'True', 'warn_error': 'None', 'target_path': 'None', 'profiles_dir': '/Users/rushabh/.dbt', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'debug': 'False', 'indirect_selection': 'eager', 'empty': 'False', 'log_cache_events': 'False', 'no_print': 'None', 'log_format': 'default', 'quiet': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'invocation_command': 'dbt run', 'write_json': 'True'}
+[0m11:53:44.983586 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:53:44.985632 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.04637696, "process_in_blocks": "0", "process_kernel_time": 0.142461, "process_mem_max_rss": "109379584", "process_out_blocks": "0", "process_user_time": 0.596891}
+[0m11:53:44.985876 [debug] [MainThread]: Command `dbt run` failed at 11:53:44.985826 after 0.05 seconds
+[0m11:53:44.986022 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1091c0180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1090429f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fce470>]}
+[0m11:53:44.986166 [debug] [MainThread]: Flushing usage events
+[0m11:53:45.590773 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:54:29.822627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c80c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d66bb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d66b890>]}
+
+
+============================== 11:54:29.825016 | 6b5af1f5-b252-4549-af53-86031254a021 ==============================
+[0m11:54:29.825016 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:54:29.825350 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'log_cache_events': 'False', 'log_format': 'default', 'invocation_command': 'dbt ', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/rushabh/.dbt', 'fail_fast': 'False', 'introspect': 'True', 'quiet': 'False', 'debug': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'use_colors': 'True', 'write_json': 'True', 'no_print': 'None', 'target_path': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'empty': 'None', 'cache_selected_only': 'False'}
+[0m11:54:29.879394 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6b5af1f5-b252-4549-af53-86031254a021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c9cc050>]}
+[0m11:54:29.887031 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m11:54:29.887656 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m11:54:29.889814 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.10086029, "process_in_blocks": "0", "process_kernel_time": 0.088179, "process_mem_max_rss": "113459200", "process_out_blocks": "0", "process_user_time": 0.640164}
+[0m11:54:29.890029 [debug] [MainThread]: Command `cli deps` succeeded at 11:54:29.889979 after 0.10 seconds
+[0m11:54:29.890181 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4ee690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4ef130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4e7d50>]}
+[0m11:54:29.890325 [debug] [MainThread]: Flushing usage events
+[0m11:54:30.379603 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:54:33.541256 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10863c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10949fb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10949f890>]}
+
+
+============================== 11:54:33.543385 | 2062de2c-ef87-4966-ace4-514c24bad108 ==============================
+[0m11:54:33.543385 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:54:33.543692 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'no_print': 'None', 'target_path': 'None', 'debug': 'False', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'indirect_selection': 'eager', 'profiles_dir': '/Users/rushabh/.dbt', 'fail_fast': 'False', 'version_check': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'invocation_command': 'dbt run', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'warn_error': 'None', 'log_cache_events': 'False', 'write_json': 'True'}
+[0m11:54:33.736862 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2062de2c-ef87-4966-ace4-514c24bad108', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1087f8050>]}
+[0m11:54:33.761941 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2062de2c-ef87-4966-ace4-514c24bad108', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109fd7df0>]}
+[0m11:54:33.762305 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m11:54:33.820989 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m11:54:33.847829 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:54:33.847997 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:54:33.848276 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.example
+[0m11:54:33.850706 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2062de2c-ef87-4966-ace4-514c24bad108', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4c3050>]}
+[0m11:54:33.874014 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:54:33.875409 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:54:33.882950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2062de2c-ef87-4966-ace4-514c24bad108', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a00dc70>]}
+[0m11:54:33.883210 [info ] [MainThread]: Found 486 macros
+[0m11:54:33.883373 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2062de2c-ef87-4966-ace4-514c24bad108', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1da270>]}
+[0m11:54:33.884419 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m11:54:33.885343 [debug] [MainThread]: Command end result
+[0m11:54:33.895239 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:54:33.896054 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:54:33.897605 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m11:54:33.899010 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.38957724, "process_in_blocks": "0", "process_kernel_time": 0.14436, "process_mem_max_rss": "139542528", "process_out_blocks": "0", "process_user_time": 0.858575}
+[0m11:54:33.899265 [debug] [MainThread]: Command `dbt run` succeeded at 11:54:33.899226 after 0.39 seconds
+[0m11:54:33.899430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a672680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10927b650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a522bd0>]}
+[0m11:54:33.899575 [debug] [MainThread]: Flushing usage events
+[0m11:54:34.367370 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:56:09.419902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a2f42f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b157b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b157890>]}
+
+
+============================== 11:56:09.422556 | fd63c23f-0223-4e47-91bf-3f4db519776b ==============================
+[0m11:56:09.422556 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:56:09.422854 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'partial_parse': 'True', 'log_format': 'default', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'write_json': 'True', 'printer_width': '80', 'indirect_selection': 'eager', 'empty': 'False', 'cache_selected_only': 'False', 'invocation_command': 'dbt run', 'quiet': 'False', 'no_print': 'None', 'static_parser': 'True', 'use_colors': 'True', 'target_path': 'None', 'introspect': 'True', 'warn_error': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'send_anonymous_usage_stats': 'True'}
+[0m11:56:09.719077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fd63c23f-0223-4e47-91bf-3f4db519776b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4b4050>]}
+[0m11:56:09.743937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fd63c23f-0223-4e47-91bf-3f4db519776b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc5bdf0>]}
+[0m11:56:09.744488 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m11:56:09.803500 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m11:56:09.830798 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:56:09.830979 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:56:09.831280 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.netflix.dim
+- models.netflix.fct
+- models.netflix
+[0m11:56:09.833738 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'fd63c23f-0223-4e47-91bf-3f4db519776b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c14b050>]}
+[0m11:56:09.859596 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:56:09.861006 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:56:09.872258 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'fd63c23f-0223-4e47-91bf-3f4db519776b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc91c70>]}
+[0m11:56:09.872485 [info ] [MainThread]: Found 486 macros
+[0m11:56:09.872645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fd63c23f-0223-4e47-91bf-3f4db519776b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be5a270>]}
+[0m11:56:09.873700 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m11:56:09.874655 [debug] [MainThread]: Command end result
+[0m11:56:09.884396 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:56:09.885228 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:56:09.887259 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m11:56:09.889926 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.50537, "process_in_blocks": "0", "process_kernel_time": 0.191535, "process_mem_max_rss": "137740288", "process_out_blocks": "0", "process_user_time": 0.866993}
+[0m11:56:09.890262 [debug] [MainThread]: Command `dbt run` succeeded at 11:56:09.890211 after 0.51 seconds
+[0m11:56:09.890460 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c2fb930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af33650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1aabd0>]}
+[0m11:56:09.890633 [debug] [MainThread]: Flushing usage events
+[0m11:56:10.419394 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:59:12.435457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c7a82f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d603b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d603890>]}
+
+
+============================== 11:59:12.439281 | e50a1796-2bb1-40b1-a733-91868b2bc5cb ==============================
+[0m11:59:12.439281 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:59:12.439596 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'write_json': 'True', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'introspect': 'True', 'profiles_dir': '/Users/rushabh/.dbt', 'warn_error': 'None', 'quiet': 'False', 'invocation_command': 'dbt clean', 'log_format': 'default', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'cache_selected_only': 'False', 'no_print': 'None', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'debug': 'False', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'partial_parse': 'True', 'use_colors': 'True'}
+[0m11:59:12.510268 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e50a1796-2bb1-40b1-a733-91868b2bc5cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c968050>]}
+[0m11:59:12.521723 [debug] [MainThread]: Resource report: {"command_name": "clean", "command_success": true, "command_wall_clock_time": 0.12779692, "process_in_blocks": "0", "process_kernel_time": 0.141519, "process_mem_max_rss": "107626496", "process_out_blocks": "0", "process_user_time": 0.667611}
+[0m11:59:12.521945 [debug] [MainThread]: Command `dbt clean` succeeded at 11:59:12.521894 after 0.13 seconds
+[0m11:59:12.522099 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d48abe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d48af10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d7dce50>]}
+[0m11:59:12.522241 [debug] [MainThread]: Flushing usage events
+[0m11:59:13.076902 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:59:21.028067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a4c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1098a7b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1098a7890>]}
+
+
+============================== 11:59:21.031133 | f00a938a-346f-4db6-bd96-bad9c1971fe9 ==============================
+[0m11:59:21.031133 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:59:21.031432 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'write_json': 'True', 'use_colors': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'introspect': 'True', 'fail_fast': 'False', 'version_check': 'True', 'debug': 'False', 'partial_parse': 'True', 'target_path': 'None', 'invocation_command': 'dbt deps', 'static_parser': 'True', 'quiet': 'False', 'profiles_dir': '/Users/rushabh/.dbt'}
+[0m11:59:21.086688 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f00a938a-346f-4db6-bd96-bad9c1971fe9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108c0c050>]}
+[0m11:59:21.101202 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m11:59:21.101647 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m11:59:21.103117 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.1079445, "process_in_blocks": "0", "process_kernel_time": 0.118463, "process_mem_max_rss": "113278976", "process_out_blocks": "0", "process_user_time": 0.648376}
+[0m11:59:21.103359 [debug] [MainThread]: Command `dbt deps` succeeded at 11:59:21.103305 after 0.11 seconds
+[0m11:59:21.103522 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10972e690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10972f130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109727950>]}
+[0m11:59:21.103684 [debug] [MainThread]: Flushing usage events
+[0m11:59:21.550027 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:59:30.495326 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1c42f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b027b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b027890>]}
+
+
+============================== 11:59:30.498018 | 7a1f8a06-3202-47f6-8c84-913f671c880d ==============================
+[0m11:59:30.498018 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:59:30.498320 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'static_parser': 'True', 'version_check': 'True', 'log_cache_events': 'False', 'empty': 'False', 'invocation_command': 'dbt run', 'debug': 'False', 'use_colors': 'True', 'no_print': 'None', 'indirect_selection': 'eager', 'printer_width': '80', 'log_format': 'default', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'fail_fast': 'False'}
+[0m11:59:30.786603 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a384050>]}
+[0m11:59:30.811481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb2bdf0>]}
+[0m11:59:30.811938 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m11:59:30.872483 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m11:59:30.872985 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:59:30.873186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb3f650>]}
+[0m11:59:31.200526 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m11:59:31.202782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109b8c140>]}
+[0m11:59:31.221721 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:59:31.223040 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:59:31.233196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c0ab070>]}
+[0m11:59:31.233417 [info ] [MainThread]: Found 486 macros
+[0m11:59:31.233578 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7a1f8a06-3202-47f6-8c84-913f671c880d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c05a5b0>]}
+[0m11:59:31.234263 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m11:59:31.234517 [debug] [MainThread]: Command end result
+[0m11:59:31.244907 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:59:31.245764 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:59:31.247383 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m11:59:31.248983 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.78657997, "process_in_blocks": "0", "process_kernel_time": 0.187703, "process_mem_max_rss": "138215424", "process_out_blocks": "0", "process_user_time": 1.161047}
+[0m11:59:31.249254 [debug] [MainThread]: Command `dbt run` succeeded at 11:59:31.249209 after 0.79 seconds
+[0m11:59:31.249424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ae03650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1c1180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1c12e0>]}
+[0m11:59:31.249564 [debug] [MainThread]: Flushing usage events
+[0m11:59:31.725680 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:59:54.933720 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ee82f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109d4bb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109d4b890>]}
+
+
+============================== 11:59:54.936578 | 4cbec425-99a5-492a-a008-f62ff6740480 ==============================
+[0m11:59:54.936578 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:59:54.936878 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'version_check': 'True', 'write_json': 'True', 'invocation_command': 'dbt ls', 'no_print': 'None', 'static_parser': 'True', 'profiles_dir': '/Users/rushabh/.dbt', 'partial_parse': 'True', 'indirect_selection': 'eager', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'use_colors': 'True', 'empty': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'target_path': 'None', 'warn_error': 'None', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'cache_selected_only': 'False'}
+[0m11:59:55.179710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4cbec425-99a5-492a-a008-f62ff6740480', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1090a4050>]}
+[0m11:59:55.204803 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4cbec425-99a5-492a-a008-f62ff6740480', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a8838a0>]}
+[0m11:59:55.205429 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m11:59:55.262530 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m11:59:55.297346 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:59:55.297529 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:59:55.297808 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m11:59:55.300350 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4cbec425-99a5-492a-a008-f62ff6740480', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ad72f50>]}
+[0m11:59:55.363624 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m11:59:55.364933 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m11:59:55.374204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4cbec425-99a5-492a-a008-f62ff6740480', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a8b9b80>]}
+[0m11:59:55.374438 [info ] [MainThread]: Found 486 macros
+[0m11:59:55.374596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4cbec425-99a5-492a-a008-f62ff6740480', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aa78e50>]}
+[0m11:59:55.374904 [warn ] [MainThread]: No nodes selected!
+[0m11:59:55.376660 [debug] [MainThread]: Resource report: {"command_name": "list", "command_success": true, "command_wall_clock_time": 0.47788054, "process_in_blocks": "0", "process_kernel_time": 0.178438, "process_mem_max_rss": "138723328", "process_out_blocks": "0", "process_user_time": 0.864896}
+[0m11:59:55.377031 [debug] [MainThread]: Command `dbt ls` succeeded at 11:59:55.376991 after 0.48 seconds
+[0m11:59:55.377192 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aedbee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109b27650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ad77e90>]}
+[0m11:59:55.377331 [debug] [MainThread]: Flushing usage events
+[0m11:59:55.813380 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:05:48.227150 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10abe82f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba4bb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba4b890>]}
+
+
+============================== 12:05:48.230448 | c4d3ed40-bc77-4ef1-abb5-5390c3e46951 ==============================
+[0m12:05:48.230448 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:05:48.230763 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'no_print': 'None', 'write_json': 'True', 'target_path': 'None', 'fail_fast': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'indirect_selection': 'eager', 'quiet': 'False', 'invocation_command': 'dbt run', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'static_parser': 'True', 'warn_error': 'None', 'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'log_cache_events': 'False', 'partial_parse': 'True'}
+[0m12:05:48.520083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c4d3ed40-bc77-4ef1-abb5-5390c3e46951', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ada4050>]}
+[0m12:05:48.545322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c4d3ed40-bc77-4ef1-abb5-5390c3e46951', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c54fdf0>]}
+[0m12:05:48.545883 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:05:48.605085 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:05:48.643263 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:05:48.643454 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:05:48.643728 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m12:05:48.646167 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c4d3ed40-bc77-4ef1-abb5-5390c3e46951', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca3b050>]}
+[0m12:05:48.667666 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:05:48.670188 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:05:48.681580 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c4d3ed40-bc77-4ef1-abb5-5390c3e46951', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c585c70>]}
+[0m12:05:48.681816 [info ] [MainThread]: Found 486 macros
+[0m12:05:48.681986 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c4d3ed40-bc77-4ef1-abb5-5390c3e46951', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c752270>]}
+[0m12:05:48.682969 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:05:48.683857 [debug] [MainThread]: Command end result
+[0m12:05:48.692940 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:05:48.693693 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:05:48.695485 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:05:48.697729 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.5112524, "process_in_blocks": "0", "process_kernel_time": 0.207912, "process_mem_max_rss": "137641984", "process_out_blocks": "0", "process_user_time": 0.892903}
+[0m12:05:48.697991 [debug] [MainThread]: Command `dbt run` succeeded at 12:05:48.697952 after 0.51 seconds
+[0m12:05:48.698175 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cbea680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b827650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10caaabd0>]}
+[0m12:05:48.698369 [debug] [MainThread]: Flushing usage events
+[0m12:05:49.273640 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:14:29.613236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a12c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af87b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af87890>]}
+
+
+============================== 12:14:29.616484 | 39fe1064-9411-4be3-a338-9df6092179a9 ==============================
+[0m12:14:29.616484 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:14:29.616775 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'no_print': 'None', 'empty': 'None', 'static_parser': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'printer_width': '80', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'log_cache_events': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'indirect_selection': 'eager', 'write_json': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt init netflix', 'partial_parse': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'quiet': 'False'}
+[0m12:14:29.629664 [info ] [MainThread]: Setting up your profile.
+[0m12:18:00.864510 [info ] [MainThread]: Profile netflix written to /Users/rushabh/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:18:00.875870 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 211.30159, "process_in_blocks": "0", "process_kernel_time": 0.179498, "process_mem_max_rss": "126959616", "process_out_blocks": "0", "process_user_time": 0.724321}
+[0m12:18:00.885075 [debug] [MainThread]: Command `dbt init` succeeded at 12:18:00.884098 after 211.31 seconds
+[0m12:18:00.887756 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc7a2c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bccca70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb3e250>]}
+[0m12:18:00.890646 [debug] [MainThread]: Flushing usage events
+[0m12:18:01.514210 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:19:17.713651 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c3802f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1e3b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1e3890>]}
+
+
+============================== 12:19:17.716805 | 8092369a-5f2a-4d7f-b404-66c9337eedc5 ==============================
+[0m12:19:17.716805 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:19:17.717118 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'quiet': 'False', 'use_colors': 'True', 'invocation_command': 'dbt run', 'write_json': 'True', 'printer_width': '80', 'empty': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'fail_fast': 'False', 'debug': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'profiles_dir': '/Users/rushabh/.dbt', 'introspect': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'no_print': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True'}
+[0m12:19:18.008789 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8092369a-5f2a-4d7f-b404-66c9337eedc5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c540050>]}
+[0m12:19:18.033864 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8092369a-5f2a-4d7f-b404-66c9337eedc5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dcafdf0>]}
+[0m12:19:18.034425 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:19:18.093002 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:19:18.132735 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:19:18.132925 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:19:18.133205 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m12:19:18.135747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8092369a-5f2a-4d7f-b404-66c9337eedc5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e19b050>]}
+[0m12:19:18.158082 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:19:18.159478 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:19:18.170584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8092369a-5f2a-4d7f-b404-66c9337eedc5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dce5c70>]}
+[0m12:19:18.170795 [info ] [MainThread]: Found 486 macros
+[0m12:19:18.170953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8092369a-5f2a-4d7f-b404-66c9337eedc5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10deae270>]}
+[0m12:19:18.171875 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:19:18.172736 [debug] [MainThread]: Command end result
+[0m12:19:18.182378 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:19:18.183323 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:19:18.184953 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:19:18.187491 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.511985, "process_in_blocks": "0", "process_kernel_time": 0.19113, "process_mem_max_rss": "138297344", "process_out_blocks": "0", "process_user_time": 0.877861}
+[0m12:19:18.187752 [debug] [MainThread]: Command `dbt run` succeeded at 12:19:18.187711 after 0.51 seconds
+[0m12:19:18.187919 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e34a680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cfbf650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e23abd0>]}
+[0m12:19:18.188059 [debug] [MainThread]: Flushing usage events
+[0m12:19:18.769966 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:19:42.042382 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af442f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bda7b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bda7890>]}
+
+
+============================== 12:19:42.045223 | 33176653-2724-4859-b115-63c4a3d6f05f ==============================
+[0m12:19:42.045223 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:19:42.045521 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt run', 'partial_parse': 'True', 'target_path': 'None', 'debug': 'False', 'version_check': 'True', 'introspect': 'True', 'use_colors': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'no_print': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'empty': 'False', 'warn_error': 'None', 'quiet': 'False', 'fail_fast': 'False', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'cache_selected_only': 'False', 'printer_width': '80', 'profiles_dir': '/Users/rushabh/.dbt', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False'}
+[0m12:19:42.292828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '33176653-2724-4859-b115-63c4a3d6f05f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b104050>]}
+[0m12:19:42.317987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '33176653-2724-4859-b115-63c4a3d6f05f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8dfdf0>]}
+[0m12:19:42.318646 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:19:42.376760 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:19:42.409758 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:19:42.409943 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:19:42.410229 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m12:19:42.412645 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '33176653-2724-4859-b115-63c4a3d6f05f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cdcf050>]}
+[0m12:19:42.434043 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:19:42.435318 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:19:42.444946 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '33176653-2724-4859-b115-63c4a3d6f05f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c915c70>]}
+[0m12:19:42.445156 [info ] [MainThread]: Found 486 macros
+[0m12:19:42.445315 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '33176653-2724-4859-b115-63c4a3d6f05f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cade270>]}
+[0m12:19:42.446216 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:19:42.447047 [debug] [MainThread]: Command end result
+[0m12:19:42.456574 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:19:42.457395 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:19:42.459056 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:19:42.464513 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.4541914, "process_in_blocks": "0", "process_kernel_time": 0.163236, "process_mem_max_rss": "139640832", "process_out_blocks": "0", "process_user_time": 0.875606}
+[0m12:19:42.464805 [debug] [MainThread]: Command `dbt run` succeeded at 12:19:42.464763 after 0.45 seconds
+[0m12:19:42.464978 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cf7e680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bb83650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ce2abd0>]}
+[0m12:19:42.465120 [debug] [MainThread]: Flushing usage events
+[0m12:19:42.945255 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:20:29.974599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10849c2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1092fbb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1092fb890>]}
+
+
+============================== 12:20:29.977074 | b6227973-753d-4ea7-a0ee-37bed79b9c7e ==============================
+[0m12:20:29.977074 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:20:29.977397 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'indirect_selection': 'eager', 'target_path': 'None', 'warn_error': 'None', 'debug': 'False', 'partial_parse': 'True', 'profiles_dir': '/Users/rushabh/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'printer_width': '80', 'quiet': 'False', 'introspect': 'True', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt ', 'empty': 'None', 'fail_fast': 'False', 'write_json': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'version_check': 'True', 'log_format': 'default'}
+[0m12:20:30.029444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b6227973-753d-4ea7-a0ee-37bed79b9c7e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108660050>]}
+[0m12:20:30.036700 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m12:20:30.037215 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m12:20:30.039365 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.10518388, "process_in_blocks": "0", "process_kernel_time": 0.093167, "process_mem_max_rss": "111919104", "process_out_blocks": "0", "process_user_time": 0.632465}
+[0m12:20:30.039603 [debug] [MainThread]: Command `cli deps` succeeded at 12:20:30.039546 after 0.11 seconds
+[0m12:20:30.039746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10917e690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10917f130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109177d50>]}
+[0m12:20:30.039888 [debug] [MainThread]: Flushing usage events
+[0m12:20:30.510602 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:21:43.185099 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108b142f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109977b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109977890>]}
+
+
+============================== 12:21:43.187774 | 8dcd09de-56e2-4056-8647-97470a647ad2 ==============================
+[0m12:21:43.187774 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:21:43.188073 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'no_print': 'None', 'partial_parse': 'True', 'empty': 'False', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'static_parser': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'debug': 'False', 'target_path': 'None', 'use_colors': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'log_format': 'default', 'quiet': 'False', 'invocation_command': 'dbt run'}
+[0m12:21:43.455407 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8dcd09de-56e2-4056-8647-97470a647ad2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108cd4050>]}
+[0m12:21:43.480250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8dcd09de-56e2-4056-8647-97470a647ad2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4afdf0>]}
+[0m12:21:43.480805 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:21:43.544744 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:21:43.572167 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:21:43.572349 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:21:43.572623 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.staging
+[0m12:21:43.575126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8dcd09de-56e2-4056-8647-97470a647ad2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a99b050>]}
+[0m12:21:43.597386 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:21:43.598743 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:21:43.610095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8dcd09de-56e2-4056-8647-97470a647ad2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4e5c70>]}
+[0m12:21:43.610305 [info ] [MainThread]: Found 486 macros
+[0m12:21:43.610457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8dcd09de-56e2-4056-8647-97470a647ad2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a6ae270>]}
+[0m12:21:43.611377 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:21:43.612242 [debug] [MainThread]: Command end result
+[0m12:21:43.622447 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:21:43.623334 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:21:43.624905 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:21:43.626932 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.47588134, "process_in_blocks": "0", "process_kernel_time": 0.183203, "process_mem_max_rss": "139100160", "process_out_blocks": "0", "process_user_time": 0.860217}
+[0m12:21:43.627198 [debug] [MainThread]: Command `dbt run` succeeded at 12:21:43.627156 after 0.48 seconds
+[0m12:21:43.627364 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ab4a680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109753650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a9fabd0>]}
+[0m12:21:43.627508 [debug] [MainThread]: Flushing usage events
+[0m12:21:44.135874 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:26:03.257837 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1282f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af8bb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af8b890>]}
+
+
+============================== 12:26:03.261049 | 7c209dad-d555-4443-afbd-337fa3d0063d ==============================
+[0m12:26:03.261049 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:26:03.261352 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'warn_error': 'None', 'debug': 'False', 'quiet': 'False', 'log_format': 'default', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'write_json': 'True', 'empty': 'False', 'printer_width': '80', 'profiles_dir': '/Users/rushabh/.dbt', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'version_check': 'True', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'use_colors': 'True', 'invocation_command': 'dbt run'}
+[0m12:26:03.559532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7c209dad-d555-4443-afbd-337fa3d0063d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a2e8050>]}
+[0m12:26:03.584693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7c209dad-d555-4443-afbd-337fa3d0063d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bac3df0>]}
+[0m12:26:03.585291 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:26:03.646774 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:26:03.684325 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:26:03.684531 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:26:03.684820 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.example
+[0m12:26:03.687263 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7c209dad-d555-4443-afbd-337fa3d0063d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfaf050>]}
+[0m12:26:03.710268 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:26:03.711593 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:26:03.723108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7c209dad-d555-4443-afbd-337fa3d0063d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10baf9c70>]}
+[0m12:26:03.723333 [info ] [MainThread]: Found 486 macros
+[0m12:26:03.723498 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7c209dad-d555-4443-afbd-337fa3d0063d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bcc2270>]}
+[0m12:26:03.724435 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:26:03.725286 [debug] [MainThread]: Command end result
+[0m12:26:03.735245 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:26:03.736163 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:26:03.737939 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:26:03.740398 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.5202654, "process_in_blocks": "0", "process_kernel_time": 0.199593, "process_mem_max_rss": "135708672", "process_out_blocks": "0", "process_user_time": 0.876757}
+[0m12:26:03.740685 [debug] [MainThread]: Command `dbt run` succeeded at 12:26:03.740643 after 0.52 seconds
+[0m12:26:03.740854 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c15e680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ad67650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c03ebd0>]}
+[0m12:26:03.741001 [debug] [MainThread]: Flushing usage events
+[0m12:26:04.357173 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:27:22.913481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c3942f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1f7b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d1f7890>]}
+
+
+============================== 12:27:22.916237 | 94be2ef4-340d-4251-b587-581e758b3c94 ==============================
+[0m12:27:22.916237 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:27:22.916578 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'version_check': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt run', 'static_parser': 'True', 'target_path': 'None', 'warn_error': 'None', 'no_print': 'None', 'partial_parse': 'True', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/rushabh/.dbt', 'use_colors': 'True', 'debug': 'False', 'write_json': 'True', 'cache_selected_only': 'False'}
+[0m12:27:23.180865 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '94be2ef4-340d-4251-b587-581e758b3c94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c550050>]}
+[0m12:27:23.206175 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '94be2ef4-340d-4251-b587-581e758b3c94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd2fdf0>]}
+[0m12:27:23.206714 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:27:23.264704 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:27:23.291076 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:27:23.291254 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:27:23.291530 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.netflix.staging
+[0m12:27:23.293903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '94be2ef4-340d-4251-b587-581e758b3c94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e21f050>]}
+[0m12:27:23.315951 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:27:23.317210 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:27:23.329420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '94be2ef4-340d-4251-b587-581e758b3c94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10dd65c70>]}
+[0m12:27:23.329704 [info ] [MainThread]: Found 486 macros
+[0m12:27:23.329952 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '94be2ef4-340d-4251-b587-581e758b3c94', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10df2e270>]}
+[0m12:27:23.331009 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:27:23.332055 [debug] [MainThread]: Command end result
+[0m12:27:23.344239 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:27:23.345100 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:27:23.348226 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:27:23.350442 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.47192362, "process_in_blocks": "0", "process_kernel_time": 0.177348, "process_mem_max_rss": "139542528", "process_out_blocks": "0", "process_user_time": 0.864305}
+[0m12:27:23.350782 [debug] [MainThread]: Command `dbt run` succeeded at 12:27:23.350713 after 0.47 seconds
+[0m12:27:23.351008 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e3ce680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cfd3650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e2babd0>]}
+[0m12:27:23.351184 [debug] [MainThread]: Flushing usage events
+[0m12:27:23.868730 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:30:34.317574 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4482f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2abb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2ab890>]}
+
+
+============================== 12:30:34.320664 | 66cf2fd3-a421-4275-84d8-c91c152e8380 ==============================
+[0m12:30:34.320664 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:30:34.320967 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'empty': 'False', 'partial_parse': 'True', 'no_print': 'None', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'write_json': 'True', 'quiet': 'False', 'use_colors': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_format': 'default', 'profiles_dir': '/Users/rushabh/.dbt', 'debug': 'False', 'static_parser': 'True', 'invocation_command': 'dbt run', 'introspect': 'True'}
+[0m12:30:34.614852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '66cf2fd3-a421-4275-84d8-c91c152e8380', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a608050>]}
+[0m12:30:34.639885 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '66cf2fd3-a421-4275-84d8-c91c152e8380', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bde3df0>]}
+[0m12:30:34.641066 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:30:34.698226 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:30:34.732204 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:30:34.732389 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:30:34.732667 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.staging
+[0m12:30:34.735174 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '66cf2fd3-a421-4275-84d8-c91c152e8380', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c2cf050>]}
+[0m12:30:34.756881 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:30:34.758319 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:30:34.769331 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '66cf2fd3-a421-4275-84d8-c91c152e8380', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be19c70>]}
+[0m12:30:34.769553 [info ] [MainThread]: Found 486 macros
+[0m12:30:34.769722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '66cf2fd3-a421-4275-84d8-c91c152e8380', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bfe2270>]}
+[0m12:30:34.770639 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:30:34.771492 [debug] [MainThread]: Command end result
+[0m12:30:34.781705 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:30:34.782624 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:30:34.784361 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:30:34.786983 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.5095306, "process_in_blocks": "0", "process_kernel_time": 0.202489, "process_mem_max_rss": "138067968", "process_out_blocks": "0", "process_user_time": 0.869095}
+[0m12:30:34.787253 [debug] [MainThread]: Command `dbt run` succeeded at 12:30:34.787213 after 0.51 seconds
+[0m12:30:34.787422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c47e680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b087650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c362bd0>]}
+[0m12:30:34.787566 [debug] [MainThread]: Flushing usage events
+[0m12:30:35.332413 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:30:49.487659 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c6682f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4cbb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d4cb890>]}
+
+
+============================== 12:30:49.490452 | f0fc4b84-88f6-49ea-9e60-5bdd069cdc60 ==============================
+[0m12:30:49.490452 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:30:49.490777 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'empty': 'False', 'debug': 'False', 'no_print': 'None', 'static_parser': 'True', 'printer_width': '80', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'quiet': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'cache_selected_only': 'False', 'log_format': 'default', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'version_check': 'True', 'partial_parse': 'True', 'use_colors': 'True', 'target_path': 'None', 'write_json': 'True', 'invocation_command': 'dbt run'}
+[0m12:30:49.734271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f0fc4b84-88f6-49ea-9e60-5bdd069cdc60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c828050>]}
+[0m12:30:49.759238 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f0fc4b84-88f6-49ea-9e60-5bdd069cdc60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e003df0>]}
+[0m12:30:49.759688 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:30:49.816714 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:30:49.842908 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:30:49.843084 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:30:49.843351 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models
+[0m12:30:49.845690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f0fc4b84-88f6-49ea-9e60-5bdd069cdc60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e4ef050>]}
+[0m12:30:49.866511 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:30:49.867957 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:30:49.878102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f0fc4b84-88f6-49ea-9e60-5bdd069cdc60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e039c70>]}
+[0m12:30:49.878316 [info ] [MainThread]: Found 486 macros
+[0m12:30:49.878471 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f0fc4b84-88f6-49ea-9e60-5bdd069cdc60', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e202270>]}
+[0m12:30:49.879383 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:30:49.880254 [debug] [MainThread]: Command end result
+[0m12:30:49.889913 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:30:49.890750 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:30:49.892288 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:30:49.894289 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.44045547, "process_in_blocks": "0", "process_kernel_time": 0.176897, "process_mem_max_rss": "138854400", "process_out_blocks": "0", "process_user_time": 0.870048}
+[0m12:30:49.894563 [debug] [MainThread]: Command `dbt run` succeeded at 12:30:49.894519 after 0.44 seconds
+[0m12:30:49.894730 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e69e680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d2a7650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e552bd0>]}
+[0m12:30:49.894877 [debug] [MainThread]: Flushing usage events
+[0m12:30:50.280488 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:31:16.170621 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1088502f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096b3b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096b3890>]}
+
+
+============================== 12:31:16.173301 | f545e5e1-5298-4477-af81-289b461f7583 ==============================
+[0m12:31:16.173301 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:31:16.173598 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'static_parser': 'True', 'partial_parse': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run', 'write_json': 'True', 'debug': 'False', 'warn_error': 'None', 'empty': 'False', 'log_cache_events': 'False', 'no_print': 'None', 'use_colors': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'introspect': 'True', 'log_format': 'default', 'profiles_dir': '/Users/rushabh/.dbt', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'quiet': 'False', 'use_experimental_parser': 'False', 'version_check': 'True'}
+[0m12:31:16.419437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f545e5e1-5298-4477-af81-289b461f7583', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108a10050>]}
+[0m12:31:16.444863 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f545e5e1-5298-4477-af81-289b461f7583', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a1ebdf0>]}
+[0m12:31:16.445514 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:31:16.503381 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:31:16.530937 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:31:16.531120 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:31:16.531392 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models
+[0m12:31:16.533801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f545e5e1-5298-4477-af81-289b461f7583', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a6db050>]}
+[0m12:31:16.556076 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:31:16.557381 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:31:16.568054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f545e5e1-5298-4477-af81-289b461f7583', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a221c70>]}
+[0m12:31:16.568331 [info ] [MainThread]: Found 486 macros
+[0m12:31:16.568516 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f545e5e1-5298-4477-af81-289b461f7583', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3ea270>]}
+[0m12:31:16.569534 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m12:31:16.570543 [debug] [MainThread]: Command end result
+[0m12:31:16.580233 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:31:16.581003 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:31:16.582494 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/run_results.json
+[0m12:31:16.584639 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.4483493, "process_in_blocks": "0", "process_kernel_time": 0.176489, "process_mem_max_rss": "137035776", "process_out_blocks": "0", "process_user_time": 0.871781}
+[0m12:31:16.584930 [debug] [MainThread]: Command `dbt run` succeeded at 12:31:16.584885 after 0.45 seconds
+[0m12:31:16.585106 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a886680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10948f650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a742bd0>]}
+[0m12:31:16.585273 [debug] [MainThread]: Flushing usage events
+[0m12:31:17.009361 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:31:49.553250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1085482f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093abb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093ab890>]}
+
+
+============================== 12:31:49.556284 | bf05bcfb-ba8f-49b8-965f-fb9090af1cb8 ==============================
+[0m12:31:49.556284 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:31:49.556602 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'quiet': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/rushabh/.dbt', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'log_cache_events': 'False', 'static_parser': 'True', 'empty': 'None', 'invocation_command': 'dbt ls', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'target_path': 'None', 'debug': 'False', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'indirect_selection': 'eager', 'version_check': 'True'}
+[0m12:31:49.821985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bf05bcfb-ba8f-49b8-965f-fb9090af1cb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108708050>]}
+[0m12:31:49.847506 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bf05bcfb-ba8f-49b8-965f-fb9090af1cb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109eaf8a0>]}
+[0m12:31:49.848041 [info ] [MainThread]: Registered adapter: snowflake=1.9.0
+[0m12:31:49.905795 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m12:31:49.942980 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m12:31:49.943164 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m12:31:49.943447 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models
+[0m12:31:49.945930 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bf05bcfb-ba8f-49b8-965f-fb9090af1cb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a39ef50>]}
+[0m12:31:49.967706 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/manifest.json
+[0m12:31:49.970091 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/target/semantic_manifest.json
+[0m12:31:49.980771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bf05bcfb-ba8f-49b8-965f-fb9090af1cb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109ee5b80>]}
+[0m12:31:49.980986 [info ] [MainThread]: Found 486 macros
+[0m12:31:49.981142 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bf05bcfb-ba8f-49b8-965f-fb9090af1cb8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a0a4e50>]}
+[0m12:31:49.981450 [warn ] [MainThread]: No nodes selected!
+[0m12:31:49.983126 [debug] [MainThread]: Resource report: {"command_name": "list", "command_success": true, "command_wall_clock_time": 0.4677203, "process_in_blocks": "0", "process_kernel_time": 0.182848, "process_mem_max_rss": "136937472", "process_out_blocks": "0", "process_user_time": 0.856002}
+[0m12:31:49.983492 [debug] [MainThread]: Command `dbt ls` succeeded at 12:31:49.983447 after 0.47 seconds
+[0m12:31:49.983675 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a507ee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109187650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3a7e90>]}
+[0m12:31:49.983826 [debug] [MainThread]: Flushing usage events
+[0m12:31:50.400989 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:33:17.322992 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8bc2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d71bb10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d71b890>]}
+
+
+============================== 12:33:17.325290 | 2a521b08-c1ea-4c4b-8208-fb492334fdf1 ==============================
+[0m12:33:17.325290 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:33:17.325605 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'profiles_dir': '/Users/rushabh/.dbt', 'invocation_command': 'dbt ', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'no_print': 'None', 'target_path': 'None', 'introspect': 'True', 'log_path': '/Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/logs', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'write_json': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'printer_width': '80', 'debug': 'False', 'cache_selected_only': 'False', 'log_cache_events': 'False'}
+[0m12:33:17.377417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2a521b08-c1ea-4c4b-8208-fb492334fdf1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca7c050>]}
+[0m12:33:17.387970 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m12:33:17.388476 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m12:33:17.390564 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": true, "command_wall_clock_time": 0.098765664, "process_in_blocks": "0", "process_kernel_time": 0.096996, "process_mem_max_rss": "113393664", "process_out_blocks": "0", "process_user_time": 0.638076}
+[0m12:33:17.390779 [debug] [MainThread]: Command `cli deps` succeeded at 12:33:17.390729 after 0.10 seconds
+[0m12:33:17.390930 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d59e690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d59f130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d597d50>]}
+[0m12:33:17.391067 [debug] [MainThread]: Flushing usage events
+[0m12:33:17.861149 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:00:07.402212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108bb82f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109a13b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109a13890>]}
+
+
+============================== 16:00:07.407633 | 1795f38b-331b-427d-aeab-e5465c75b2a1 ==============================
+[0m16:00:07.407633 [info ] [MainThread]: Running with dbt=1.10.13
+[0m16:00:07.408286 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'write_json': 'True', 'printer_width': '80', 'use_experimental_parser': 'False', 'warn_error': 'None', 'introspect': 'True', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': '/Users/rushabh/.dbt', 'use_colors': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'no_print': 'None', 'empty': 'None', 'static_parser': 'True', 'log_format': 'default', 'version_check': 'True', 'cache_selected_only': 'False', 'partial_parse': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt deps', 'target_path': 'None'}
+[0m16:00:07.408902 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/rushabh/Documents/Data Science - Machine Learning/netflix-dbt/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:00:07.411545 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 0.05697, "process_in_blocks": "0", "process_kernel_time": 0.126268, "process_mem_max_rss": "109330432", "process_out_blocks": "0", "process_user_time": 0.59285}
+[0m16:00:07.411873 [debug] [MainThread]: Command `dbt deps` failed at 16:00:07.411815 after 0.06 seconds
+[0m16:00:07.412071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109a7c180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10990e9f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10989a580>]}
+[0m16:00:07.412265 [debug] [MainThread]: Flushing usage events
+[0m16:00:07.921405 [debug] [MainThread]: An error was encountered while trying to flush usage events
